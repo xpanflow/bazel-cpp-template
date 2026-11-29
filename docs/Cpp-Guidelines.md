@@ -15,7 +15,7 @@
 
 ## Functions, classes, and ownership
 
-- Give each function one job. At around 40 lines, consider extracting a step you can name and test separately. [Google guidance on short functions](https://google.github.io/styleguide/cppguide.html#Write_Short_Functions)
+- Give each function one job. At around 70 lines, consider extracting a step you can name and test separately. [Google guidance on short functions](https://google.github.io/styleguide/cppguide.html#Write_Short_Functions)
 - Initialize members in constructors. Mark single-argument constructors `explicit` when conversion should be deliberate. Mark read-only queries `const`.
 - Use classes to carry state or enforce invariants. Use a free function when the operation needs no object state.
 - Put ordinary implementations in `.cpp` files. Keep templates and short inline definitions in headers where needed.
